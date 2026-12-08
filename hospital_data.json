@@ -1,0 +1,67 @@
+{
+  "patients": [
+    {
+      "id": 101,
+      "name": "poornima",
+      "age": 19,
+      "gender": "Female",
+      "symptoms": "fever",
+      "priority": "Low",
+      "doctor": "",
+      "bed_assigned": true,
+      "status": "Admitted",
+      "created_at": "2026-12-08 21:29:12"
+    },
+    {
+      "id": 102,
+      "name": "Virat",
+      "age": 18,
+      "gender": "Female",
+      "symptoms": "Fever",
+      "priority": "Medium",
+      "doctor": "",
+      "bed_assigned": true,
+      "status": "Admitted",
+      "created_at": "2026-12-08 21:29:29"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Asha",
+      "specialty": "Emergency Medicine",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Dr. Ravi",
+      "specialty": "General Medicine",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Dr. Meera",
+      "specialty": "Cardiology",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Dr. Kiran",
+      "specialty": "Orthopedics",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Dr. Neha",
+      "specialty": "Pediatrics",
+      "available": true
+    }
+  ],
+  "total_beds": 20,
+  "activities": [
+    "08-12-2026 21:29 \u2014 Patient 102 (Virat) registered \u2014 Medium priority.",
+    "08-12-2026 21:29 \u2014 Patient 101 (poornima) registered \u2014 Low priority.",
+    "Prototype started."
+  ],
+  "next_patient_id": 103
+}
